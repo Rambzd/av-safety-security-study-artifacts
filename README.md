@@ -1,10 +1,34 @@
 # Study Artifacts: Safety and Security Governance, Threat Prioritization, and Tooling Gaps in the Autonomous Driving Industry
 
+[![Venue](https://img.shields.io/badge/Submission-IEEE%2048th%20S%26P%20Symposium-0F2C59?style=flat-square)](#)
+[![Standards](https://img.shields.io/badge/Standards-ISO%2026262%20%7C%20SOTIF%20%7C%20ISO%2FSAE%2021434%20%7C%20UN%20R155-0284C7?style=flat-square)](#)
+[![Sample](https://img.shields.io/badge/Empirical%20Sample-N%3D15%20OEMs%2C%20Tier--1s%20%26%20L4%20Robotaxis-059669?style=flat-square)](#)
+
 This repository contains the anonymized study artifacts accompanying our submission:
 
 > ***Without Cybersecurity, You Cannot Prove Safety: An Empirical Study of Safety and Security Governance, Threat Prioritization, and Tooling Gaps in the Autonomous Driving Industry***
 
+![Academic vs Practitioner Threat Gap](assets/av_security_gap_chart.png)
+
 ---
+
+## Executive Highlights (Key Contributions)
+
+- **Ecosystem-Wide Empirical Sample ($N = 15$ from $200+$ Contacted):** Semi-structured interviews (35–65 min) spanning global automotive OEMs, Tier-1 suppliers, semiconductor providers, cybersecurity consultancies, and SAE L4/L5 robotaxi operators.
+- **The Academic–Industry Threat Gap:** Contrasts academic literature's heavy concentration on physical sensor/perception spoofing against practitioner priorities: **OTA verification velocity gaps**, **cryptographic key management**, **OEM–Tier-1/2 TARA/CIA transfer friction**, and **legacy in-vehicle bus exposure**.
+- **Rigorous Thematic Coding:** Hybrid inductive–deductive analysis yielding **6 primary thematic categories** and **37 secondary codes** across **178 coded transcript segments**.
+
+```mermaid
+flowchart LR
+    Literature["5 Surveyed AV Security SoKs<br/>(Academic Attack Taxonomy)"] --> Compare{"Empirical Comparison<br/>(SRQ1 – SRQ4)"}
+    Practitioners["N = 15 Industry Experts<br/>(OEMs, Tier-1s, Chips, L4 Fleets)"] --> Compare
+    Compare --> Gov["Co-Engineering Governance<br/>(ISO 26262 + ISO/SAE 21434)"]
+    Compare --> Supply["Supply-Chain TARA &<br/>CIA Boundary Friction"]
+    Compare --> OTA["OTA Verification Velocity vs.<br/>Safety Re-Homologation (UN R155)"]
+```
+
+---
+
 
 ## Contents
 
